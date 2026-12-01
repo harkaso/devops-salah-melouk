@@ -9,7 +9,7 @@ services:
     depends_on:
       - redis
   redis:
-    image: redis:7.4
+    image: redis:8.2
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
       - redis-data:/data
